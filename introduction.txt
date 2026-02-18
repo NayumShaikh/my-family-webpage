@@ -1,0 +1,38 @@
+we have studied about the heading tags:-
+
+there are 6 types of heading tags
+h1
+h2
+h3
+h4
+h5
+h6
+---------------------------------------------------------------------------------------------------------
+ paragraph tag:- 
+               it is used to write the paragraph in html webpage.
+               paragraph is written in html as:- <p></p>
+ ---------------------------------------------------------------------------------------------------------------------
+
+
+ Github:- 
+        github is an platform where we can manually save our codes.
+
+        you have to register in github-->after that you will be assigned with one username
+        and password--> you have two login in Github.
+----------------------------------------------------------------------------------------------------------------
+
+How we can deploy our webpage through github:-
+
+What is deployment:- deployment is part of our application or web application development when youare 
+                     developing website and taht website you have to see through link.
+                     Ex:- WWW.ggogle.com--> it will show the google website
+            
+NOTE:- ****LIKE THAT WEBSITES THAT WE ARE PRACTCING OUR CONEPTS SHOULD ALSO BE SEEN WITH LINK 
+            THAT'S WHY WE CAN DO THAT THROUGH GITHUB*****
+
+----------------------------------------------------------------------------------------------------------
+
+STEPS:-
+1. login in github 
+2.click on top left corner of github you will seee one create repository NEW buttton you click that.
+3.after that you have to do give repository name repository name will be of your wish.
